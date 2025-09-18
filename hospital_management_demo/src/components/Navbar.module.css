@@ -1,0 +1,84 @@
+.navbar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  background: linear-gradient(to right, #6a11cb, #2575fc);
+  padding: 12px 24px;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.15);
+}
+
+.logo {
+  font-size: 24px;
+  font-weight: 700;
+  color: white;
+}
+
+.logoLink {
+  text-decoration: none;
+  color: inherit;
+}
+
+.navLinks {
+  list-style: none;
+  display: flex;
+  gap: 24px;
+  margin: 0;
+  padding: 0;
+}
+
+.navLinks li a {
+  text-decoration: none;
+  color: white;
+  font-weight: 500;
+  font-size: 16px;
+  transition: color 0.3s ease;
+}
+
+.navLinks li a:hover {
+  color: #ffef96;
+}
+
+.navAction {
+  display: flex;
+  align-items: center;
+  gap: 16px;
+}
+
+.loginButton {
+  background-color: white;
+  border: none;
+  padding: 8px 18px;
+  border-radius: 25px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: background-color 0.3s ease, transform 0.2s ease;
+}
+
+.loginButton:hover {
+  background-color: #ffeaa7;
+  transform: scale(1.05);
+}
+
+.profile {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  background-color: white;
+  padding: 3px 8px;
+  border-radius: 25px;
+  box-shadow: 0 2px 6px rgba(0, 0, 0, 0.1);
+}
+
+.profilePhoto {
+  width: 34px;
+  height: 34px;
+  border-radius: 50%;
+  object-fit: cover;
+  border: 2px solid #6a11cb;
+}
+
+.userRole {
+  font-size: 0.85rem;
+  font-weight: 600;
+  color: #333;
+}

@@ -1,0 +1,58 @@
+.form {
+  max-width: 480px;
+  margin: 2rem auto;
+  padding: 1.25rem;
+  background-color: #f8fbff;
+  border: 1px solid #d0e0f0;
+  border-radius: 10px;
+  box-shadow: 0 2px 8px rgba(0, 60, 120, 0.08);
+  font-family: 'Segoe UI', Tahoma, sans-serif;
+}
+
+.form h2 {
+  margin-bottom: 1rem;
+  font-size: 1.3rem;
+  color: #003366;
+  text-align: center;
+}
+
+.form label {
+  font-size: 0.85rem;
+  color: #004080;
+  margin-bottom: 0.3rem;
+  display: inline-block;
+}
+
+.form input,
+.form select,
+.form textarea {
+  width: 100%;
+  padding: 0.5rem 0.75rem;
+  border: 1px solid #b0cbe2;
+  border-radius: 6px;
+  font-size: 0.95rem;
+  margin-bottom: 1rem;
+  background-color: #fff;
+  box-sizing: border-box;
+}
+
+.form textarea {
+  resize: vertical;
+  min-height: 60px;
+}
+
+.form button {
+  width: 100%;
+  padding: 0.65rem;
+  background-color: #0074d9;
+  color: white;
+  border: none;
+  border-radius: 6px;
+  font-size: 1rem;
+  cursor: pointer;
+  transition: background-color 0.3s ease;
+}
+
+.form button:hover {
+  background-color: #005fa3;
+}

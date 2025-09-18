@@ -1,0 +1,69 @@
+.infoCard {
+  display: flex;
+  flex-direction: row;
+  align-items: stretch;
+  justify-content: space-between;
+  flex-wrap: nowrap;
+  background: linear-gradient(135deg, #e6f7ff 0%, #ffffff 100%);
+  border-radius: 18px;
+  box-shadow: 0 15px 40px rgba(0, 123, 255, 0.2);
+  overflow: hidden;
+  margin: 3rem auto;
+  max-width: 960px;
+  border: 1px solid #cce0ff;
+}
+
+.videoSection {
+  flex: 3; /* Now takes up 3 parts out of 5 */
+  max-width: 60%;
+  background-color: #f0f8ff;
+  padding: 1rem;
+}
+
+.textSection {
+  flex: 2; /* Takes 2 parts out of 5 */
+  max-width: 40%;
+  padding: 2rem;
+  background-color: #ffffff;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+}
+
+.videoSection video {
+  border-radius: 12px;
+  width: 100%;
+  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.15);
+}
+
+
+.textSection h2 {
+  font-size: 2rem;
+  color: #005fbf;
+  margin-bottom: 1rem;
+  font-weight: 600;
+}
+
+.textSection p {
+  font-size: 1.1rem;
+  color: #444;
+  line-height: 1.7;
+  margin-bottom: 2rem;
+}
+
+.textSection .button {
+  background: linear-gradient(to right, #0077cc, #00bfff);
+  color: white;
+  padding: 0.8rem 1.5rem;
+  font-size: 1rem;
+  font-weight: 500;
+  border: none;
+  border-radius: 50px;
+  cursor: pointer;
+  box-shadow: 0 4px 12px rgba(0, 123, 255, 0.4);
+  transition: background 0.3s ease;
+}
+
+.textSection .button:hover {
+  background: linear-gradient(to right, #0066aa, #0099dd);
+}
